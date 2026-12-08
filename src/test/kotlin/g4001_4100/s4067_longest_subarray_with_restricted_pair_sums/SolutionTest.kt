@@ -9,7 +9,7 @@ internal class SolutionTest {
     fun maxSubarray() {
         assertThat<Int>(
             Solution().maxSubarray(intArrayOf(2, 3, 5, 3, 2, 1)),
-            equalTo<Int>(3)
+            equalTo<Int>(3),
         )
     }
 

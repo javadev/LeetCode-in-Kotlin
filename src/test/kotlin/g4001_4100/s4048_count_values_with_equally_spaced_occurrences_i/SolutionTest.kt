@@ -9,7 +9,7 @@ internal class SolutionTest {
     fun countSpecialIntegers() {
         assertThat<Int>(
             Solution().countSpecialIntegers(intArrayOf(1, 8, 1, 5, 1, 5, 8, 5)),
-            equalTo<Int>(2)
+            equalTo<Int>(2),
         )
     }
 
@@ -17,7 +17,7 @@ internal class SolutionTest {
     fun countSpecialIntegers2() {
         assertThat<Int>(
             Solution().countSpecialIntegers(intArrayOf(8, 8, 8, 8)),
-            equalTo<Int>(0)
+            equalTo<Int>(0),
         )
     }
 
@@ -25,7 +25,7 @@ internal class SolutionTest {
     fun countSpecialIntegers3() {
         assertThat<Int>(
             Solution().countSpecialIntegers(intArrayOf(8, 6, 6, 8, 8)),
-            equalTo<Int>(0)
+            equalTo<Int>(0),
         )
     }
 }

@@ -9,7 +9,7 @@ internal class SolutionTest {
     fun largestPower() {
         assertThat<IntArray>(
             Solution().largestPower(intArrayOf(7, 5)),
-            equalTo<IntArray>(intArrayOf(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2))
+            equalTo<IntArray>(intArrayOf(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2)),
         )
     }
 
@@ -17,7 +17,7 @@ internal class SolutionTest {
     fun largestPower2() {
         assertThat<IntArray>(
             Solution().largestPower(intArrayOf(3, 1, 7)),
-            equalTo<IntArray>(intArrayOf(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3))
+            equalTo<IntArray>(intArrayOf(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3)),
         )
     }
 }

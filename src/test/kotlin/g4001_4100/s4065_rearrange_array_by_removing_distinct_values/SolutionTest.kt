@@ -9,7 +9,7 @@ internal class SolutionTest {
     fun rearrangeArray() {
         assertThat<IntArray>(
             Solution().rearrangeArray(intArrayOf(3, 1, 3, 2, 1, 3)),
-            equalTo<IntArray>(intArrayOf(1, 2, 3, 1, 3, 3))
+            equalTo<IntArray>(intArrayOf(1, 2, 3, 1, 3, 3)),
         )
     }
 
@@ -17,7 +17,7 @@ internal class SolutionTest {
     fun rearrangeArray2() {
         assertThat<IntArray>(
             Solution().rearrangeArray(intArrayOf(7, 7, 4, 4, 4)),
-            equalTo<IntArray>(intArrayOf(4, 7, 4, 7, 4))
+            equalTo<IntArray>(intArrayOf(4, 7, 4, 7, 4)),
         )
     }
 }

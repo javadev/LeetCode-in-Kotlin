@@ -9,7 +9,7 @@ internal class SolutionTest {
     fun minQueenMoves() {
         assertThat<Int>(
             Solution().minQueenMoves(intArrayOf(8, 1), intArrayOf(1, 8)),
-            equalTo<Int>(1)
+            equalTo<Int>(1),
         )
     }
 
@@ -17,7 +17,7 @@ internal class SolutionTest {
     fun minQueenMoves2() {
         assertThat<Int>(
             Solution().minQueenMoves(intArrayOf(4, 2), intArrayOf(1, 3)),
-            equalTo<Int>(2)
+            equalTo<Int>(2),
         )
     }
 
@@ -25,7 +25,7 @@ internal class SolutionTest {
     fun minQueenMoves3() {
         assertThat<Int>(
             Solution().minQueenMoves(intArrayOf(1, 1), intArrayOf(1, 1)),
-            equalTo<Int>(0)
+            equalTo<Int>(0),
         )
     }
 }

@@ -12,10 +12,10 @@ internal class SolutionTest {
                 arrayOf<IntArray>(
                     intArrayOf(1, 2),
                     intArrayOf(2, 3),
-                    intArrayOf(3, 4)
-                )
+                    intArrayOf(3, 4),
+                ),
             ),
-            equalTo<Long>(2L)
+            equalTo<Long>(2L),
         )
     }
 
@@ -26,10 +26,10 @@ internal class SolutionTest {
                 arrayOf<IntArray>(
                     intArrayOf(1, 5),
                     intArrayOf(2, 4),
-                    intArrayOf(3, 6)
-                )
+                    intArrayOf(3, 6),
+                ),
             ),
-            equalTo<Long>(3L)
+            equalTo<Long>(3L),
         )
     }
 
@@ -40,10 +40,10 @@ internal class SolutionTest {
                 arrayOf<IntArray>(
                     intArrayOf(1, 2),
                     intArrayOf(3, 4),
-                    intArrayOf(5, 6)
-                )
+                    intArrayOf(5, 6),
+                ),
             ),
-            equalTo<Long>(0L)
+            equalTo<Long>(0L),
         )
     }
 }

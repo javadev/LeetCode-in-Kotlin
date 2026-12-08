@@ -9,7 +9,7 @@ internal class SolutionTest {
     fun minOperations() {
         assertThat<Long>(
             Solution().minOperations(intArrayOf(10, 12, 14, 16)),
-            equalTo<Long>(9L)
+            equalTo<Long>(9L),
         )
     }
 
@@ -17,7 +17,7 @@ internal class SolutionTest {
     fun minOperations2() {
         assertThat<Long>(
             Solution().minOperations(intArrayOf(9, 10, 11, 10)),
-            equalTo<Long>(2L)
+            equalTo<Long>(2L),
         )
     }
 

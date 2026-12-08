@@ -9,7 +9,7 @@ internal class SolutionTest {
     fun maxEqualAdjacentPairs() {
         assertThat<Int>(
             Solution().maxEqualAdjacentPairs(intArrayOf(1, 2, 3, 2)),
-            equalTo<Int>(2)
+            equalTo<Int>(2),
         )
     }
 
@@ -17,7 +17,7 @@ internal class SolutionTest {
     fun maxEqualAdjacentPairs2() {
         assertThat<Int>(
             Solution().maxEqualAdjacentPairs(intArrayOf(1, 2, 1, 2, 1)),
-            equalTo<Int>(4)
+            equalTo<Int>(4),
         )
     }
 
@@ -25,7 +25,7 @@ internal class SolutionTest {
     fun maxEqualAdjacentPairs3() {
         assertThat<Int>(
             Solution().maxEqualAdjacentPairs(intArrayOf(1, 1, 1)),
-            equalTo<Int>(2)
+            equalTo<Int>(2),
         )
     }
 }

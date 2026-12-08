@@ -9,7 +9,7 @@ internal class SolutionTest {
     fun longestSubarray() {
         assertThat<Int>(
             Solution().longestSubarray(intArrayOf(4, 1, 2), 3),
-            equalTo<Int>(3)
+            equalTo<Int>(3),
         )
     }
 
@@ -17,7 +17,7 @@ internal class SolutionTest {
     fun longestSubarray2() {
         assertThat<Int>(
             Solution().longestSubarray(intArrayOf(5, 3, 4), 7),
-            equalTo<Int>(2)
+            equalTo<Int>(2),
         )
     }
 
@@ -25,7 +25,7 @@ internal class SolutionTest {
     fun longestSubarray3() {
         assertThat<Int>(
             Solution().longestSubarray(intArrayOf(2, 2, 5), 6),
-            equalTo<Int>(2)
+            equalTo<Int>(2),
         )
     }
 }

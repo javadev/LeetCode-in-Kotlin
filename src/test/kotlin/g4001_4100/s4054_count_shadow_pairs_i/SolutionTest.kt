@@ -9,7 +9,7 @@ internal class SolutionTest {
     fun shadowPairs() {
         assertThat<Long>(
             Solution().shadowPairs(intArrayOf(3, 1, 4, 1, 5)),
-            equalTo<Long>(3L)
+            equalTo<Long>(3L),
         )
     }
 
@@ -17,7 +17,7 @@ internal class SolutionTest {
     fun shadowPairs2() {
         assertThat<Long>(
             Solution().shadowPairs(intArrayOf(6, 7, 6, 6, 7)),
-            equalTo<Long>(4L)
+            equalTo<Long>(4L),
         )
     }
 

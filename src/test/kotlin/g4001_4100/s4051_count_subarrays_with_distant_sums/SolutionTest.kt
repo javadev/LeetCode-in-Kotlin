@@ -9,7 +9,7 @@ internal class SolutionTest {
     fun distantSubarrays() {
         assertThat<Long>(
             Solution().distantSubarrays(intArrayOf(1, 2, 1), 4L, 1),
-            equalTo<Long>(5L)
+            equalTo<Long>(5L),
         )
     }
 
@@ -17,7 +17,7 @@ internal class SolutionTest {
     fun distantSubarrays2() {
         assertThat<Long>(
             Solution().distantSubarrays(intArrayOf(2, -1, 3), 2L, 2),
-            equalTo<Long>(2L)
+            equalTo<Long>(2L),
         )
     }
 
@@ -25,7 +25,7 @@ internal class SolutionTest {
     fun distantSubarrays3() {
         assertThat<Long>(
             Solution().distantSubarrays(intArrayOf(-3, 1, 2), 0L, 3),
-            equalTo<Long>(2L)
+            equalTo<Long>(2L),
         )
     }
 }

@@ -11,9 +11,10 @@ internal class SolutionTest {
             Solution().maxEarnings(
                 arrayOf<IntArray>(
                     intArrayOf(2, 5, 4),
-                    intArrayOf(6, 8, 3)
-                )
-            ), equalTo<Long>(8L)
+                    intArrayOf(6, 8, 3),
+                ),
+            ),
+            equalTo<Long>(8L),
         )
     }
 
@@ -21,7 +22,7 @@ internal class SolutionTest {
     fun maxEarnings2() {
         assertThat<Long>(
             Solution().maxEarnings(arrayOf<IntArray>(intArrayOf(3, 5, 4), intArrayOf(4, 7, 8), intArrayOf(8, 10, 3))),
-            equalTo<Long>(12L)
+            equalTo<Long>(12L),
         )
     }
 
@@ -29,7 +30,7 @@ internal class SolutionTest {
     fun maxEarnings3() {
         assertThat<Long>(
             Solution().maxEarnings(arrayOf<IntArray>(intArrayOf(1, 2, 2), intArrayOf(4, 5, 2), intArrayOf(7, 9, 3))),
-            equalTo<Long>(11L)
+            equalTo<Long>(11L),
         )
     }
 }

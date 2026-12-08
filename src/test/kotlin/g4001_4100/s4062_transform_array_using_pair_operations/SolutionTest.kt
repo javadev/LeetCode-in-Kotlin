@@ -9,14 +9,15 @@ internal class SolutionTest {
     fun canTransform() {
         assertThat<Boolean>(
             Solution().canTransform(intArrayOf(1, 2, 3), intArrayOf(0, 2, 4)),
-            equalTo<Boolean>(true)
+            equalTo<Boolean>(true),
         )
     }
 
     @Test
     fun canTransform2() {
         assertThat<Boolean>(
-            Solution().canTransform(intArrayOf(-5, -5), intArrayOf(-15, 5)), equalTo<Boolean>(true)
+            Solution().canTransform(intArrayOf(-5, -5), intArrayOf(-15, 5)),
+            equalTo<Boolean>(true),
         )
     }
 
@@ -24,7 +25,7 @@ internal class SolutionTest {
     fun canTransform3() {
         assertThat<Boolean>(
             Solution().canTransform(intArrayOf(1, 2, 1), intArrayOf(0, 2, 5)),
-            equalTo<Boolean>(false)
+            equalTo<Boolean>(false),
         )
     }
 }
