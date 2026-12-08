@@ -1,23 +1,28 @@
-package g4001_4100.s4053_minimum_operations_to_make_every_element_palindromic;
+package g4001_4100.s4053_minimum_operations_to_make_every_element_palindromic
 
-import static org.hamcrest.CoreMatchers.equalTo;
-import static org.hamcrest.MatcherAssert.assertThat;
+import org.hamcrest.CoreMatchers.equalTo
+import org.hamcrest.MatcherAssert.assertThat
+import org.junit.jupiter.api.Test
 
-import org.junit.jupiter.api.Test;
-
-class SolutionTest {
+internal class SolutionTest {
     @Test
-    void minOperations() {
-        assertThat(new Solution().minOperations(new int[] {10, 12, 14, 16}), equalTo(9L));
+    fun minOperations() {
+        assertThat<Long>(
+            Solution().minOperations(intArrayOf(10, 12, 14, 16)),
+            equalTo<Long>(9L)
+        )
     }
 
     @Test
-    void minOperations2() {
-        assertThat(new Solution().minOperations(new int[] {9, 10, 11, 10}), equalTo(2L));
+    fun minOperations2() {
+        assertThat<Long>(
+            Solution().minOperations(intArrayOf(9, 10, 11, 10)),
+            equalTo<Long>(2L)
+        )
     }
 
     @Test
-    void minOperations3() {
-        assertThat(new Solution().minOperations(new int[] {125}), equalTo(2L));
+    fun minOperations3() {
+        assertThat<Long>(Solution().minOperations(intArrayOf(125)), equalTo<Long>(2L))
     }
 }

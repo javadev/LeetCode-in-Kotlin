@@ -1,23 +1,28 @@
-package g4001_4100.s4054_count_shadow_pairs_i;
+package g4001_4100.s4054_count_shadow_pairs_i
 
-import static org.hamcrest.CoreMatchers.equalTo;
-import static org.hamcrest.MatcherAssert.assertThat;
+import org.hamcrest.CoreMatchers.equalTo
+import org.hamcrest.MatcherAssert.assertThat
+import org.junit.jupiter.api.Test
 
-import org.junit.jupiter.api.Test;
-
-class SolutionTest {
+internal class SolutionTest {
     @Test
-    void shadowPairs() {
-        assertThat(new Solution().shadowPairs(new int[] {3, 1, 4, 1, 5}), equalTo(3L));
+    fun shadowPairs() {
+        assertThat<Long>(
+            Solution().shadowPairs(intArrayOf(3, 1, 4, 1, 5)),
+            equalTo<Long>(3L)
+        )
     }
 
     @Test
-    void shadowPairs2() {
-        assertThat(new Solution().shadowPairs(new int[] {6, 7, 6, 6, 7}), equalTo(4L));
+    fun shadowPairs2() {
+        assertThat<Long>(
+            Solution().shadowPairs(intArrayOf(6, 7, 6, 6, 7)),
+            equalTo<Long>(4L)
+        )
     }
 
     @Test
-    void shadowPairs3() {
-        assertThat(new Solution().shadowPairs(new int[] {1, 2, 3, 4}), equalTo(6L));
+    fun shadowPairs3() {
+        assertThat<Long>(Solution().shadowPairs(intArrayOf(1, 2, 3, 4)), equalTo<Long>(6L))
     }
 }

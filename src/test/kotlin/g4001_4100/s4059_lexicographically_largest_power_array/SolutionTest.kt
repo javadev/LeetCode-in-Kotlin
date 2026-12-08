@@ -1,22 +1,23 @@
-package g4001_4100.s4059_lexicographically_largest_power_array;
+package g4001_4100.s4059_lexicographically_largest_power_array
 
-import static org.hamcrest.CoreMatchers.equalTo;
-import static org.hamcrest.MatcherAssert.assertThat;
+import org.hamcrest.CoreMatchers.equalTo
+import org.hamcrest.MatcherAssert.assertThat
+import org.junit.jupiter.api.Test
 
-import org.junit.jupiter.api.Test;
-
-class SolutionTest {
+internal class SolutionTest {
     @Test
-    void largestPower() {
-        assertThat(
-                new Solution().largestPower(new int[] {7, 5}),
-                equalTo(new int[] {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2}));
+    fun largestPower() {
+        assertThat<IntArray>(
+            Solution().largestPower(intArrayOf(7, 5)),
+            equalTo<IntArray>(intArrayOf(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2))
+        )
     }
 
     @Test
-    void largestPower2() {
-        assertThat(
-                new Solution().largestPower(new int[] {3, 1, 7}),
-                equalTo(new int[] {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3}));
+    fun largestPower2() {
+        assertThat<IntArray>(
+            Solution().largestPower(intArrayOf(3, 1, 7)),
+            equalTo<IntArray>(intArrayOf(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3))
+        )
     }
 }

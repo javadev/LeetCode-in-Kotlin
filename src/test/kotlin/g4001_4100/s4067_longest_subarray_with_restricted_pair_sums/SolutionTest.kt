@@ -1,18 +1,20 @@
-package g4001_4100.s4067_longest_subarray_with_restricted_pair_sums;
+package g4001_4100.s4067_longest_subarray_with_restricted_pair_sums
 
-import static org.hamcrest.CoreMatchers.equalTo;
-import static org.hamcrest.MatcherAssert.assertThat;
+import org.hamcrest.CoreMatchers.equalTo
+import org.hamcrest.MatcherAssert.assertThat
+import org.junit.jupiter.api.Test
 
-import org.junit.jupiter.api.Test;
-
-class SolutionTest {
+internal class SolutionTest {
     @Test
-    void maxSubarray() {
-        assertThat(new Solution().maxSubarray(new int[] {2, 3, 5, 3, 2, 1}), equalTo(3));
+    fun maxSubarray() {
+        assertThat<Int>(
+            Solution().maxSubarray(intArrayOf(2, 3, 5, 3, 2, 1)),
+            equalTo<Int>(3)
+        )
     }
 
     @Test
-    void maxSubarray2() {
-        assertThat(new Solution().maxSubarray(new int[] {3, 4, 5, 6}), equalTo(4));
+    fun maxSubarray2() {
+        assertThat<Int>(Solution().maxSubarray(intArrayOf(3, 4, 5, 6)), equalTo<Int>(4))
     }
 }

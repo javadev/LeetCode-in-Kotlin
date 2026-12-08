@@ -1,29 +1,49 @@
-package g4001_4100.s4057_number_of_intersecting_interval_pairs_ii;
+package g4001_4100.s4057_number_of_intersecting_interval_pairs_ii
 
-import static org.hamcrest.CoreMatchers.equalTo;
-import static org.hamcrest.MatcherAssert.assertThat;
+import org.hamcrest.CoreMatchers.equalTo
+import org.hamcrest.MatcherAssert.assertThat
+import org.junit.jupiter.api.Test
 
-import org.junit.jupiter.api.Test;
-
-class SolutionTest {
+internal class SolutionTest {
     @Test
-    void countIntersectingIntervals() {
-        assertThat(
-                new Solution().countIntersectingIntervals(new int[][] {{1, 2}, {2, 3}, {3, 4}}),
-                equalTo(2L));
+    fun countIntersectingIntervals() {
+        assertThat<Long>(
+            Solution().countIntersectingIntervals(
+                arrayOf<IntArray>(
+                    intArrayOf(1, 2),
+                    intArrayOf(2, 3),
+                    intArrayOf(3, 4)
+                )
+            ),
+            equalTo<Long>(2L)
+        )
     }
 
     @Test
-    void countIntersectingIntervals2() {
-        assertThat(
-                new Solution().countIntersectingIntervals(new int[][] {{1, 5}, {2, 4}, {3, 6}}),
-                equalTo(3L));
+    fun countIntersectingIntervals2() {
+        assertThat<Long>(
+            Solution().countIntersectingIntervals(
+                arrayOf<IntArray>(
+                    intArrayOf(1, 5),
+                    intArrayOf(2, 4),
+                    intArrayOf(3, 6)
+                )
+            ),
+            equalTo<Long>(3L)
+        )
     }
 
     @Test
-    void countIntersectingIntervals3() {
-        assertThat(
-                new Solution().countIntersectingIntervals(new int[][] {{1, 2}, {3, 4}, {5, 6}}),
-                equalTo(0L));
+    fun countIntersectingIntervals3() {
+        assertThat<Long>(
+            Solution().countIntersectingIntervals(
+                arrayOf<IntArray>(
+                    intArrayOf(1, 2),
+                    intArrayOf(3, 4),
+                    intArrayOf(5, 6)
+                )
+            ),
+            equalTo<Long>(0L)
+        )
     }
 }

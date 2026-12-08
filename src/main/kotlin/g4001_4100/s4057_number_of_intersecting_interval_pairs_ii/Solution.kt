@@ -4,13 +4,13 @@ package g4001_4100.s4057_number_of_intersecting_interval_pairs_ii
 // #2026_12_08_Time_31_ms_(85.59%)_Space_223.79_MB_(51.97%)
 
 class Solution {
-    fun countIntersectingIntervals(`in`: Array<IntArray?>): Long {
+    fun countIntersectingIntervals(`in`: Array<IntArray>): Long {
         val n = `in`.size
         val st = IntArray(n)
         val en = IntArray(n)
         for (i in 0..<n) {
-            st[i] = `in`[i]!![0]
-            en[i] = `in`[i]!![1]
+            st[i] = `in`[i][0]
+            en[i] = `in`[i][1]
         }
         st.sort()
         en.sort()
