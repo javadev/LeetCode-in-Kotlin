@@ -19,7 +19,7 @@ class Solution {
         var largeTop = 0
         var smallCount = 0
         var ans = 0
-        for (i in left..<right) {
+        for (i in left until right) {
             if (vals[i] < midValue) {
                 while (smallTop > 0 && vals[sidx[smallTop - 1]] < vals[i]) {
                     smallTop--
@@ -41,20 +41,20 @@ class Solution {
                         high = mid
                     }
                 }
-                ans += (smallTop - low)
+                ans += smallTop - low
                 lidx[largeTop++] = i
             }
         }
         var p = left
         var q = left + smallCount
-        for (i in left..<right) {
+        for (i in left until right) {
             if (vals[i] < midValue) {
                 temp[p++] = vals[i]
             } else {
                 temp[q++] = vals[i]
             }
         }
-        System.arraycopy(temp, left, vals, left, right - left)
+        temp.copyInto(vals, destinationOffset = left, startIndex = left, endIndex = right)
         ans += solve(left, left + smallCount, lval, midValue)
         ans += solve(left + smallCount, right, midValue, hval)
         return ans
@@ -65,7 +65,7 @@ class Solution {
         val sortedNums = nums.clone()
         sortedNums.sort()
         var uniqueCount = 0
-        for (i in 0..<n) {
+        for (i in 0 until n) {
             if (i == 0 || sortedNums[i] != sortedNums[i - 1]) {
                 sortedNums[uniqueCount++] = sortedNums[i]
             }
@@ -74,8 +74,8 @@ class Solution {
         temp = IntArray(n)
         sidx = IntArray(n)
         lidx = IntArray(n)
-        for (i in 0..<n) {
-            vals[i] = sortedNums.binarySearch(0, uniqueCount, nums[i])
+        for (i in 0 until n) {
+            vals[i] = sortedNums.binarySearch(nums[i], fromIndex = 0, toIndex = uniqueCount)
         }
         return solve(0, n, 0, uniqueCount)
     }
